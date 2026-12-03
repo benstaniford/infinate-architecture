@@ -1,0 +1,50 @@
+{
+  "name": "infinite-architecture",
+  "version": "0.1.0",
+  "description": "Infinitely zoomable architecture diagrams of any code repository, drawn by an embedded Claude session.",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "bin": {
+    "infarch": "bin/infarch.js"
+  },
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build && node scripts/build-server.mjs",
+    "start": "node bin/infarch.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "npm run build && tsx e2e/flow.ts",
+    "spike": "tsx scripts/spike.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.335",
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.23",
+    "open": "^11.0.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@xyflow/react": "^13.0.3",
+    "elkjs": "^0.12.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

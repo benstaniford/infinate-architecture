@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node
+node_modules/
+*.tsbuildinfo
+
+# Infinite Architecture's own diagram cache for this repo
+.infinite-architecture/
